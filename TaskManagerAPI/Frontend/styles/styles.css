@@ -1,0 +1,27 @@
+﻿body {
+    background-color: lightslategrey;
+}
+.btn-primary{
+    color: navajowhite;
+    background-color: black;
+    border-color: black
+}
+
+.btn:hover,
+.btn:focus,
+.btn:active {
+    color: black;
+    font-weight:400;
+    background-color: navajowhite;
+    border-color: black;
+}
+
+.form-control {
+    border-color: black;
+}
+
+.btn-check:checked + .btn, .btn.active, .btn.show, .btn:first-child:active, :not(.btn-check) + .btn:active {
+    color: navajowhite;
+    background-color: black;
+    border-color: black;
+}
